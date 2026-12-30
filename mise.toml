@@ -1,0 +1,32 @@
+[tools]
+node = "24"
+pnpm = "10.33.2"
+
+[tasks.install]
+description = "Install the pinned dependencies"
+run = "pnpm install --frozen-lockfile"
+
+[tasks.typecheck]
+description = "Type-check the source and the tests"
+run = "pnpm typecheck"
+
+[tasks.lint]
+description = "Lint the source and the tests"
+run = "pnpm lint"
+
+[tasks.test]
+description = "Run the rule tests"
+depends = ["build"]
+run = "pnpm test"
+
+[tasks.build]
+description = "Compile the package into dist"
+run = "pnpm build"
+
+[tasks.check]
+description = "Check formatting, lint, types, build and tests"
+run = "pnpm check"
+
+[tasks.pack]
+description = "List the files the published package would contain"
+run = "npm pack --dry-run"
