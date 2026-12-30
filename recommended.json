@@ -1,0 +1,12 @@
+{
+  "jsPlugins": ["./dist/index.js"],
+  "rules": {
+    "effect-observability/match-service-span-name": "error",
+    "effect-observability/no-discarded-telemetry-layer": "error",
+    "effect-observability/no-dropped-error": "error",
+    "effect-observability/no-dynamic-span-name": "error",
+    "effect-observability/no-sensitive-telemetry": "error",
+    "effect-observability/no-swallowed-cause": "error",
+    "effect-observability/require-service-span": "error"
+  }
+}
