@@ -11,7 +11,13 @@
     "spans",
     "tracing"
   ],
+  "homepage": "https://github.com/ramarivera/oxlint-plugin-effect-observability#readme",
+  "bugs": "https://github.com/ramarivera/oxlint-plugin-effect-observability/issues",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ramarivera/oxlint-plugin-effect-observability.git"
+  },
   "files": [
     "dist",
     "recommended.json",
