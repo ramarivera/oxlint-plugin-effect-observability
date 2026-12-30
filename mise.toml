@@ -30,3 +30,8 @@ run = "pnpm check"
 [tasks.pack]
 description = "List the files the published package would contain"
 run = "npm pack --dry-run"
+
+[tasks.release]
+description = "Check the package and publish it to npm. Needs an npm login"
+depends = ["check"]
+run = "npm publish"
