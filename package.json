@@ -1,5 +1,5 @@
 {
-  "name": "oxlint-plugin-effect-observability",
+  "name": "@ramarivera/oxlint-plugin-effect-observability",
   "version": "0.1.0",
   "description": "Oxlint rules that keep spans, logs, telemetry layers and error causes intact in Effect 4 code.",
   "keywords": [
@@ -26,6 +26,9 @@
     },
     "./recommended.json": "./recommended.json",
     "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "build": "node --eval \"fs.rmSync('dist', { recursive: true, force: true })\" && tsc --project tsconfig.build.json",

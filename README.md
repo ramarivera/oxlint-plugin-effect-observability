@@ -1,4 +1,4 @@
-# oxlint-plugin-effect-observability
+# @ramarivera/oxlint-plugin-effect-observability
 
 Oxlint rules that keep spans, logs, telemetry layers and error causes intact in Effect 4 code.
 
@@ -9,14 +9,14 @@ tracer layer mapped to `Layer.empty`, an error replaced without its cause.
 ## Install
 
 ```sh
-pnpm add --save-dev oxlint oxlint-plugin-effect-observability
+pnpm add --save-dev oxlint @ramarivera/oxlint-plugin-effect-observability
 ```
 
 Extend the preset in `.oxlintrc.json`:
 
 ```json
 {
-  "extends": ["./node_modules/oxlint-plugin-effect-observability/recommended.json"]
+  "extends": ["./node_modules/@ramarivera/oxlint-plugin-effect-observability/recommended.json"]
 }
 ```
 
@@ -29,7 +29,7 @@ Every rule can be `"error"`, `"warn"` or `"off"`, and takes options as a second 
 
 ```json
 {
-  "extends": ["./node_modules/oxlint-plugin-effect-observability/recommended.json"],
+  "extends": ["./node_modules/@ramarivera/oxlint-plugin-effect-observability/recommended.json"],
   "rules": {
     "effect-observability/no-swallowed-cause": "warn",
     "effect-observability/no-dropped-error": ["error", { "only": ["src/server/**"] }],
